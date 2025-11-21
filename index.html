@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Mi Página con Contenido</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <!-- Encabezado principal -->
+  <header>
+    <h1>Bienvenido a Mi Página</h1>
+  </header>
+
+  <!-- Sección: Acerca de mí -->
+  <section id="acerca-de-mi">
+    <h2>Acerca de mí</h2>
+    <p>Mi nombre es Luis Mallcco Irrazabal, tengo 19 años y actualmente estudio una carrera técnica en el Instituto Superior Tecnológico Público Manuel Scorza Torre.
+Me considero una persona creativa, responsable y apasionada por el arte visual. Me gusta el diseño gráfico y la fotografía, actividades que me permiten expresar ideas, emociones y mensajes a través de la imagen.</p>
+    <img src="WhatsApp Image 2025-10-15 at 5.27.06 PM (1).jpeg" alt="Una foto mía" width="300">
+  </section>
+
+  <!-- Sección: Habilidades -->
+  <section id="habilidades">
+    <h2>Mis habilidades</h2>
+    <ul>
+      <li>EL DISEÑO</li>
+      <li>JUGAR FUTBOL</li>
+      <li>EDICIÓN DE VIDEO</li>
+    </ul>
+  </section>
+
+  <!-- Sección: Redes Sociales -->
+  <section id="redes-sociales">
+    <p>Visita mi <a href="https://web.facebook.com/profile.php?id=100093689811493" target="_blank">Pagina de facebook</a>.</p>
+  </section>
+
+  <!-- Sección: Botón -->
+  <section id="boton">
+    <button>Haz clic aquí</button>
+  </section>
+
+  <!-- Sección: Video -->
+  <section id="video">
+    <h2>LA DAMA Y EL VAGABUNDO</h2>
+    <video width="400" controls>
+      <source src="Chavín de Huántar, el Rescate del Siglo - Tráiler Oficial.mp4" type="video/mp4">
+      Tu navegador no soporta video HTML5.
+    </video>
+  </section>
+
+  <!-- Sección: Audio -->
+  <section id="audio">
+    <h2>MUSICA</h2>
+    <audio controls>
+      <source src="Ed Sheeran ~ 🌼Shape Of You (Lyrics).mp3" type="audio/mpeg">
+      Tu navegador no soporta audio HTML5.
+    </audio>
+  </section>
+
+<!-- Sección: Formulario -->
+<!-- Sección: Formulario -->
+<section id="formulario">
+  <h2>Contáctame</h2>
+  <form action="https://formsubmit.co/mallccoluis61@gmail.com" method="POST">
+
+    
+    <label for="nombre">Nombre:</label><br>
+    <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required><br><br>
+
+    <label for="email">Correo:</label><br>
+    <input type="email" id="email" name="email" value="mallccoluis61@gmail.com" readonly><br><br>
+
+    <label for="mensaje">Mensaje:</label><br>
+    <textarea id="mensaje" name="mensaje" rows="4" cols="30" placeholder="Escribe tu mensaje aquí..." required></textarea><br><br>
+
+    <!-- Campos ocultos para seguridad y confirmación -->
+    <input type="hidden" name="_next" value="https://tusitio.com/gracias.html"> <!-- Redirige después del envío -->
+    <input type="hidden" name="_captcha" value="false">
+
+    <input type="submit" value="Enviar">
+  </form>
+</section>
+
+<!-- FORMULARIO QUE ENVÍA MENSAJES DIRECTAMENTE A WHATSAPP -->
+<section id="formulario">
+  <h2>Contáctame por WhatsApp</h2>
+
+  <form onsubmit="enviarWhatsApp(); return false;">
+    <label for="nombre">Nombre:</label><br>
+    <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required><br><br>
+
+    <label for="mensaje">Mensaje:</label><br>
+    <textarea id="mensaje" name="mensaje" rows="4" cols="30" placeholder="Escribe tu mensaje..." required></textarea><br><br>
+
+    <input type="submit" value="Enviar por WhatsApp">
+  </form>
+</section>
+
+<script>
+function enviarWhatsApp() {
+  // Tu número de WhatsApp con código de país (Perú: +51)
+  var numero = "951192576";
+
+  // Captura los valores del formulario
+  var nombre = document.getElementById("nombre").value;
+  var mensaje = document.getElementById("mensaje").value;
+
+  // Crea el texto del mensaje
+  var texto = "Hola, soy " + nombre + ". " + mensaje;
+
+  // Abre WhatsApp con el mensaje prellenado
+  var url = "https://wa.me/" + numero + "?text=" + encodeURIComponent(texto);
+  window.open(url, "_blank");
+}
+</script>
+
+
+
+  <!-- Sección: Tabla -->
+  <section id="tabla">
+    <h2>Horario de Clases</h2>
+    <table border="1">
+      <thead>
+        <tr>
+          <th>Día</th>
+          <th>Materia</th>
+          <th>Hora</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Lunes</td>
+          <td>Arquitectura y Diseño Web</td>
+          <td>10:00 - 12:00</td>
+        </tr>
+        <tr>
+          <td>Miércoles</td>
+          <td>Multimedia</td>
+          <td>14:00 - 16:00</td>
+        </tr>
+        <tr>
+          <td>Viernes</td>
+          <td>Arquitectura y diseño web</td>
+          <td>09:00 - 11:00</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- División personalizada -->
+  <div id="extra-info">
+    <h2>Información adicional</h2>
+    <p>Estoy trabajando en varios proyectos de diseño grafico y Produccion audiovisual</p>
+  </div>
+
+  <!-- Pie de página -->
+  <footer>
+    <p>© 2025 Mi Página Web</p>
+  </footer>
+
+</body>
+</html>
